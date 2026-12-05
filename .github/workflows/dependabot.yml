@@ -10,7 +10,6 @@ permissions:
 jobs:
   validate:
     name: Validate dependency updates
-    if: github.actor == 'dependabot[bot]'
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
